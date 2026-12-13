@@ -101,3 +101,5 @@ Metrics:
 ## 10. What I would do with one more day
 
 I would add API integration tests and property-based tests for non-overlap, compatibility, and turnaround invariants; improve allocation with a look-ahead strategy to protect scarce PLB capacity; add structured logging and validation for malformed stand data; and expose a configurable planning date/buffer rather than relying on a fixed sample window.
+#   A i r p o r t - S t a n d - A l l o c a t i o n  
+ 
