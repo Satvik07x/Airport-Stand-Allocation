@@ -93,7 +93,7 @@ Metrics:
 `pytest -q` checks that the sample's bad rows are reported, aircraft-size and 15-minute turnaround constraints are respected (including the exact boundary), PLB is preferred when available, impossible-to-fit flights are unassigned with a reason, and empty metrics do not divide by zero. These tests target the rules that must never be broken and the most likely edge cases. A production system would add API integration tests, malformed stand-file tests, and randomized invariant/property tests.
 
 ## 9. Use of AI
-
+- You know GPT helped me get through it most of the time, even this entire Readme it wrote!
 - **ChatGPT** was used to help outline the module structure, discuss validation edge cases, draft implementation scaffolding, and suggest focused pytest cases.
 - AI-generated suggestions were reviewed rather than accepted blindly. The implementation uses a simple deterministic greedy allocator instead of introducing a complex optimization dependency; invalid rows are recorded explicitly rather than silently skipped. The time-window policy and metric denominators are stated here so the planner can challenge them.
 - The developer should run the project, inspect the generated CSVs, execute the tests, and personally review/rework the implementation before submission. In particular, the allocator, validation rules, and metric definitions should be understood line by line.
@@ -101,5 +101,6 @@ Metrics:
 ## 10. What I would do with one more day
 
 I would add API integration tests and property-based tests for non-overlap, compatibility, and turnaround invariants; improve allocation with a look-ahead strategy to protect scarce PLB capacity; add structured logging and validation for malformed stand data; and expose a configurable planning date/buffer rather than relying on a fixed sample window.
-#   A i r p o r t - S t a n d - A l l o c a t i o n  
+#   A i r p o r t - S t a n d - A l l o c a t i o n 
+ 
  
